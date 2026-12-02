@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crystalis: the water bottle that filters as you drink</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Crystalis home">
+      <svg viewBox="0 0 26 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3F6FEF"/><stop offset="1" stop-color="#7B4BE0"/></linearGradient></defs><path d="M13 1 L24 15 Q26 28 13 31 Q0 28 2 15 Z" fill="url(#lg)"/><path d="M13 7 L19 16 Q20 24 13 26" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/></svg>
+      Crystalis
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Fill it anywhere. Drink it filtered.</h1>
+      <p>Crystalis is a reusable bottle with a filter built into the lid. Fill it at any sink or fountain and your water is filtered with every sip. A built-in tracker counts toward your daily goal.</p>
+      <div class="row">
+        <a class="btn" href="#bottles" data-track="hero-see-bottles">See the bottles</a>
+        <a class="btn alt" href="https://forms.gle/YOUR-SURVEY-LINK" data-track="hero-survey">Take the survey</a>
+      </div>
+    </div>
+    <div class="stage">
+      <svg viewBox="0 0 200 460" role="img" aria-label="Drawing of the Crystalis bottle with a filter lid and intake tracker marks" style="--c1:#8FD3FF;--c2:#4C7CF3;--lid:#2B3A8F">
+        <defs><linearGradient id="bodyHero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--c1)"/><stop offset="1" style="stop-color:var(--c2)"/></linearGradient></defs>
+        <path d="M78 40 Q78 8 100 8 Q122 8 122 40" fill="none" stroke="var(--lid)" stroke-width="9" stroke-linecap="round"/>
+        <rect x="62" y="36" width="76" height="52" rx="12" fill="var(--lid)"/>
+        <g stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"><path d="M78 50H122M78 62H122M78 74H122"/></g>
+        <path d="M70 88H130V104Q168 120 168 160V424Q168 448 144 448H56Q32 448 32 424V160Q32 120 70 104Z" fill="url(#bodyHero)"/>
+        <g stroke="#fff" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"><path d="M138 200H156M146 250H156M138 300H156M146 350H156M138 400H156"/></g>
+        <path d="M48 150V420" stroke="#fff" stroke-opacity=".35" stroke-width="8" stroke-linecap="round"/>
+      </svg>
+      <span class="tag t1">Filter lid</span>
+      <span class="tag t2">Intake tracker</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <h2>Clean water without the trip downstairs</h2>
+    <div>
+      <p>Most of us know we should drink more water. Most of us also skip it when the filtered tap is a flight of stairs away, or when we don’t trust the school fountain.</p>
+      <p>Crystalis fixes that at the bottle. The filter sits in the lid, so any tap or fountain works, and the tracker keeps your day on target.</p>
+      <div class="row"><a class="btn" href="about.html" data-track="intro-about">Read our story</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="bottles" id="bottles">
+  <div class="wrap">
+    <h2>Pick your Crystalis</h2>
+    <p>Four colorways, one bottle. Every one has the filter lid and intake tracker, and you can decorate it with handles and stickers.</p>
+    <div id="picker">
+      <div class="panel">
+        <svg viewBox="0 0 200 460" role="img" aria-label="Selected Crystalis colorway">
+          <defs><linearGradient id="bodyPick" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--c1)"/><stop offset="1" style="stop-color:var(--c2)"/></linearGradient></defs>
+          <path d="M78 40 Q78 8 100 8 Q122 8 122 40" fill="none" stroke="var(--lid)" stroke-width="9" stroke-linecap="round"/>
+          <rect x="62" y="36" width="76" height="52" rx="12" fill="var(--lid)"/>
+          <g stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"><path d="M78 50H122M78 62H122M78 74H122"/></g>
+          <path d="M70 88H130V104Q168 120 168 160V424Q168 448 144 448H56Q32 448 32 424V160Q32 120 70 104Z" fill="url(#bodyPick)"/>
+          <g stroke="#fff" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"><path d="M138 200H156M146 250H156M138 300H156M146 350H156M138 400H156"/></g>
+          <path d="M48 150V420" stroke="#fff" stroke-opacity=".35" stroke-width="8" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div>
+        <h3 id="b-name" style="font-size:2.4rem">Glacier</h3>
+        <p id="b-desc">Light blue with a navy lid. The coolest-looking way to hit your water goal.</p>
+        <div class="price">$30</div>
+        <div class="swatches" role="radiogroup" aria-label="Colorway">
+          <button role="radio" aria-checked="true" data-key="glacier"><i style="background:linear-gradient(135deg,#8FD3FF,#4C7CF3)"></i>Glacier</button>
+          <button role="radio" aria-checked="false" data-key="amethyst"><i style="background:linear-gradient(135deg,#B79CFF,#6D3FD6)"></i>Amethyst</button>
+          <button role="radio" aria-checked="false" data-key="dusk"><i style="background:linear-gradient(135deg,#4C7CF3,#8A4FE0)"></i>Dusk</button>
+          <button role="radio" aria-checked="false" data-key="frost"><i style="background:linear-gradient(135deg,#F4F7FF,#CBD8FF);border:1px solid #B9C6EE"></i>Frost</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mission">
+  <div class="wrap split">
+    <div>
+      <h2>Our vision</h2>
+      <p>A world where dehydration no longer exists and the health of humanity is transformed for the better.</p>
+    </div>
+    <div>
+      <h2>Our mission</h2>
+      <p>By providing young people with innovative hydration technology, we aim to eliminate preventable dehydration and safeguard human health, making clean water accessible to all.</p>
+    </div>
+  </div>
+</section>
+
+<section class="survey">
+  <div class="wrap">
+    <h2>Would you carry one?</h2>
+    <p>Crystalis is still a concept, and your answer shapes what we build. The survey takes about two minutes: would you buy this bottle, and what would you change?</p>
+    <div class="row"><a class="btn" href="https://forms.gle/YOUR-SURVEY-LINK" data-track="bottom-survey">Take the survey</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Crystalis is a concept created for a class. The bottle shown is a design mockup, and the product is not for sale yet.</p></div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
